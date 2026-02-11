@@ -1,0 +1,15 @@
+{
+  "name": "dictionary-thesaurus-translator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone dictionary, thesaurus, and translator web app",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
